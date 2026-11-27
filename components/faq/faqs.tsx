@@ -58,8 +58,8 @@ export const faqs: ReadonlyArray<Faq> = [
     question:
       "Is RISE Initiative a registered non-governmental organisation (NGO)?",
     answer:
-      "RISE Initiative is in the process of registering as a non-governmental organisation (NGO).",
+      "RISE Development Initiative, the corporate body behind RISE Initiative, is registered with Nigeria's Corporate Affairs Commission (CAC) under registration number 10033772.",
     plainText:
-      "RISE Initiative is in the process of registering as a non-governmental organisation (NGO).",
+      "RISE Development Initiative, the corporate body behind RISE Initiative, is registered with Nigeria's Corporate Affairs Commission (CAC) under registration number 10033772.",
   },
 ];

@@ -24,7 +24,7 @@ describe("FaqAccordion", () => {
     expect(screen.getByText(/RISE Impact Network/i)).toBeInTheDocument();
     expect(screen.getByText(/RISE Foundations/i)).toBeInTheDocument();
     expect(
-      screen.getByText(/in the process of registering/i),
+      screen.getByText(/RISE Development Initiative.*10033772/i),
     ).toBeInTheDocument();
   });
 

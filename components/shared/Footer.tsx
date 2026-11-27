@@ -59,6 +59,10 @@ export function Footer() {
               Identify, develop, and connect young people through leadership,
               mentorship, and access to opportunities.
             </p>
+            <p className="mt-4 text-xs leading-relaxed text-white/55">
+              RISE Development Initiative is registered with the Corporate
+              Affairs Commission (CAC). Registration No: CAC/IT/NO 10033772.
+            </p>
           </div>
 
           {columns.map((col) => (
