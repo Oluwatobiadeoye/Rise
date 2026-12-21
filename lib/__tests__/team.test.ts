@@ -32,18 +32,22 @@ describe("team roster", () => {
     ).toEqual(["fareedah-adedeji", "oluwadara-adedeji"]);
   });
 
-  it("gives every member a school affiliation except Yusuf", () => {
-    const withoutSchool = team.filter((m) => !m.school).map((m) => m.slug);
-    expect(withoutSchool).toEqual(["yusuf-badmus"]);
+  it("gives full-bio members a school affiliation", () => {
+    for (const member of team) {
+      if (hasBio(member)) {
+        expect(member.school).toBeTruthy();
+      }
+    }
   });
 
   it("uses specific school localities", () => {
-    expect(new Set(team.map((member) => member.school).filter(Boolean))).toEqual(
+    expect(new Set(team.map((member) => member.school))).toEqual(
       new Set([
         "Federal Government Girls' College, Owinni Hill, Sabo, Oyo town, class of 2013.",
         "EACOED Model High School, Isokun Area, Oyo town, class of 2013.",
         "SPED International Secondary School, Akinmorin, class of 2013.",
         "Nesto College, Erelu, Oyo town, class of 2013.",
+        "Ijaye Ojokoro Senior High School, Lagos State.",
       ]),
     );
   });

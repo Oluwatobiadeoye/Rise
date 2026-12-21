@@ -42,6 +42,7 @@ const schoolAffiliations = {
   eacoed: "EACOED Model High School, Isokun Area, Oyo town, class of 2013.",
   sped: "SPED International Secondary School, Akinmorin, class of 2013.",
   nesto: "Nesto College, Erelu, Oyo town, class of 2013.",
+  ijaye: "Ijaye Ojokoro Senior High School, Lagos State.",
 } as const;
 
 export const team: ReadonlyArray<TeamMember> = [
@@ -141,6 +142,7 @@ export const team: ReadonlyArray<TeamMember> = [
       "Yusuf is a Visual Designer and Digital Marketing Specialist with over seven years of experience helping businesses build their brands and grow their digital presence. He is the Team Lead at Smartech Mediaplus, where he leads creative and digital marketing initiatives. He specialises in brand identity, User Interface and User Experience (UI/UX) and mobile app design, website development, digital advertising and lead generation.",
       "Beyond his professional work, Yusuf is passionate about youth development and digital inclusion. During his undergraduate years at the University of Ibadan, he served as Financial Secretary of the National Association of Oyo State Students and Sports Director of the Department of Geography. He has also contributed to youth career awareness by facilitating an orientation session at Police Public School, Abuja, introducing students to career opportunities in digital technology. He believes in the power of design and technology to create opportunities, solve problems and inspire the next generation to participate in the digital economy.",
     ],
+    school: schoolAffiliations.ijaye,
     linkedin: "https://www.linkedin.com/in/badmus-yusuf-36915671",
     behance: "https://www.behance.net/yusufbadmus",
   },
