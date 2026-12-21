@@ -30,6 +30,8 @@ export type TeamMember = {
   photo?: StaticImageData;
   /** LinkedIn profile URL. */
   linkedin?: string;
+  /** Personal website URL. */
+  website?: string;
   /** Behance portfolio URL. */
   behance?: string;
   /** Marks a founder; renders a chip above the name on the card. */
@@ -75,6 +77,7 @@ export const team: ReadonlyArray<TeamMember> = [
     ],
     school: schoolAffiliations.sped,
     linkedin: "https://www.linkedin.com/in/oluwadara-adedeji/",
+    website: "https://darasi.me/",
   },
   {
     slug: "kunle-oguntoye",

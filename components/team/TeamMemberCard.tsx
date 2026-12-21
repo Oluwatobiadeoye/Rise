@@ -1,3 +1,4 @@
+import { Globe } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { ImagePlaceholder } from "@/components/shared/ImagePlaceholder";
@@ -55,6 +56,17 @@ export function TeamMemberCard({ member, divider = true }: TeamMemberCardProps) 
               className="text-[#0A66C2] transition-opacity hover:opacity-80"
             >
               <LinkedinIcon className="size-5" />
+            </Link>
+          )}
+          {member.website && (
+            <Link
+              href={member.website}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${member.name}'s personal website`}
+              className="text-primary transition-opacity hover:opacity-80"
+            >
+              <Globe className="size-5" aria-hidden="true" />
             </Link>
           )}
           {member.behance && (
