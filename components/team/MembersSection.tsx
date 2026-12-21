@@ -41,8 +41,11 @@ export function MembersSection() {
               <h3 className="mt-4 font-display text-xl font-bold text-ink">
                 {member.name}
               </h3>
+              {member.role ? (
+                <p className="mt-1 font-semibold text-primary">{member.role}</p>
+              ) : null}
               {member.school ? (
-                <p className="mt-1 text-sm italic text-slate/80">{member.school}</p>
+                <p className="mt-2 text-sm italic text-slate/80">{member.school}</p>
               ) : null}
             </li>
           ))}

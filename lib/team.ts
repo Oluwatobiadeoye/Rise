@@ -45,7 +45,7 @@ const schoolAffiliations = {
   eacoed: "EACOED Model High School, Isokun Area, Oyo town, Oyo State, class of 2013.",
   sped: "SPED International Secondary School, Akinmorin, Oyo State, class of 2013.",
   nesto: "Nesto College, Erelu, Oyo town, Oyo State, class of 2013.",
-  olivet: "Olivet Baptist High School, Oyo, Oyo State.",
+  olivet: "Olivet Baptist High School, Oyo, Oyo State, class of 2025.",
   ijaye: "Ijaye Ojokoro Senior High School, Lagos State, class of 2009.",
 } as const;
 
@@ -156,6 +156,7 @@ export const team: ReadonlyArray<TeamMember> = [
 export type Member = {
   slug: string;
   name: string;
+  role?: string;
   school?: string;
   photo?: StaticImageData;
 };
@@ -165,6 +166,7 @@ export const members: ReadonlyArray<Member> = [
   {
     slug: "benaiah-mojetoluwa",
     name: "Benaiah Adeyemo Mojetoluwa",
+    role: "Graphic Designer and Social Media Manager",
     school: schoolAffiliations.olivet,
     photo: mojetoluwaPhoto,
   },
