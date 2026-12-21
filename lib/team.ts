@@ -38,10 +38,10 @@ export type TeamMember = {
 
 const schoolAffiliations = {
   fggc:
-    "Federal Government Girls' College, Owinni Hill, Sabo, Oyo town, class of 2013.",
-  eacoed: "EACOED Model High School, Isokun Area, Oyo town, class of 2013.",
-  sped: "SPED International Secondary School, Akinmorin, class of 2013.",
-  nesto: "Nesto College, Erelu, Oyo town, class of 2013.",
+    "Federal Government Girls' College, Owinni Hill, Sabo, Oyo town, Oyo State, class of 2013.",
+  eacoed: "EACOED Model High School, Isokun Area, Oyo town, Oyo State, class of 2013.",
+  sped: "SPED International Secondary School, Akinmorin, Oyo State, class of 2013.",
+  nesto: "Nesto College, Erelu, Oyo town, Oyo State, class of 2013.",
   ijaye: "Ijaye Ojokoro Senior High School, Lagos State.",
 } as const;
 
