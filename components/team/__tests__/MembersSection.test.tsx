@@ -3,10 +3,10 @@ import { render, screen } from "@testing-library/react";
 import { MembersSection } from "../MembersSection";
 
 describe("MembersSection", () => {
-  it("renders the Members heading and each member with their school", () => {
+  it("renders the Team Members heading and each member with their school", () => {
     render(<MembersSection />);
     expect(
-      screen.getByRole("heading", { level: 2, name: "Members" }),
+      screen.getByRole("heading", { level: 2, name: "Team Members" }),
     ).toBeInTheDocument();
     expect(
       screen.getByRole("heading", { level: 3, name: "Mojetoluwa Benaiah Adeyemo" }),
