@@ -1,3 +1,4 @@
+import { Eyebrow } from "@/components/shared/Eyebrow";
 import { Container } from "@/components/shared/Container";
 import { TeamMemberCard } from "@/components/team/TeamMemberCard";
 import { hasBio, team } from "@/lib/team";
@@ -13,10 +14,20 @@ export function TeamGrid() {
   return (
     <section className="py-16 sm:py-20" aria-labelledby="team-grid-heading">
       <Container>
-        <h2 id="team-grid-heading" className="sr-only">
-          Team members
-        </h2>
-        <ul className="flex flex-col gap-12 sm:gap-16">
+        <div className="max-w-2xl">
+          <Eyebrow>Leadership</Eyebrow>
+          <h2
+            id="team-grid-heading"
+            className="mt-2 font-display text-3xl font-bold text-ink sm:text-4xl"
+          >
+            Founding Executives
+          </h2>
+          <p className="mt-3 leading-relaxed text-slate">
+            The professionals, mentors, and community leaders setting the
+            organisation&apos;s direction and driving its mission forward.
+          </p>
+        </div>
+        <ul className="mt-12 flex flex-col gap-12 sm:gap-16">
           {ordered.map((member, index) => (
             <TeamMemberCard
               key={member.slug}

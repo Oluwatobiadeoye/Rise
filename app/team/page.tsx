@@ -14,9 +14,9 @@ export default function TeamPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Founding Executives"
+        eyebrow="Our team"
         title="The people behind RISE."
-        lede="RISE Initiative is led by its Founding Executives: the professionals, mentors, and community leaders setting the organisation's direction and driving its mission forward."
+        lede="RISE Initiative is led by its Founding Executives, who set the organisation's direction, and supported by members who help bring its work to life."
       />
       <TeamGrid />
       <MembersSection />

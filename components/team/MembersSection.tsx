@@ -1,9 +1,10 @@
 import Image from "next/image";
+import { Eyebrow } from "@/components/shared/Eyebrow";
 import { Container } from "@/components/shared/Container";
 import { ImagePlaceholder } from "@/components/shared/ImagePlaceholder";
 import { members } from "@/lib/team";
 
-/** General members, shown as compact cards below the Founding Executives. */
+/** General members, shown as compact cards below the Founding Executives section. */
 export function MembersSection() {
   return (
     <section
@@ -11,12 +12,19 @@ export function MembersSection() {
       aria-labelledby="members-heading"
     >
       <Container>
-        <h2
-          id="members-heading"
-          className="font-display text-3xl font-bold text-ink sm:text-4xl"
-        >
-          Members
-        </h2>
+        <div className="max-w-2xl">
+          <Eyebrow>Our community</Eyebrow>
+          <h2
+            id="members-heading"
+            className="mt-2 font-display text-3xl font-bold text-ink sm:text-4xl"
+          >
+            Members
+          </h2>
+          <p className="mt-3 leading-relaxed text-slate">
+            The members who support RISE Initiative and help bring its work to
+            life.
+          </p>
+        </div>
         <ul className="mt-10 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
           {members.map((member) => (
             <li key={member.slug} className="flex flex-col">

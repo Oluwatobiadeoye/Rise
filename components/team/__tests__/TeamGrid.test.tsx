@@ -12,4 +12,11 @@ describe("TeamGrid", () => {
     render(<TeamGrid />);
     expect(screen.queryByText(/Full bio coming soon/i)).not.toBeInTheDocument();
   });
+
+  it("labels the roster as Founding Executives", () => {
+    render(<TeamGrid />);
+    expect(
+      screen.getByRole("heading", { level: 2, name: "Founding Executives" }),
+    ).toBeInTheDocument();
+  });
 });
