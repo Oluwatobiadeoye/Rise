@@ -165,7 +165,7 @@ export type Member = {
 export const members: ReadonlyArray<Member> = [
   {
     slug: "benaiah-mojetoluwa",
-    name: "Benaiah Adeyemo Mojetoluwa",
+    name: "Mojetoluwa Benaiah Adeyemo",
     role: "Graphic Designer and Social Media Manager",
     school: schoolAffiliations.olivet,
     photo: mojetoluwaPhoto,

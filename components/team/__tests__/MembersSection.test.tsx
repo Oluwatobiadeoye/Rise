@@ -9,7 +9,7 @@ describe("MembersSection", () => {
       screen.getByRole("heading", { level: 2, name: "Members" }),
     ).toBeInTheDocument();
     expect(
-      screen.getByRole("heading", { level: 3, name: "Benaiah Adeyemo Mojetoluwa" }),
+      screen.getByRole("heading", { level: 3, name: "Mojetoluwa Benaiah Adeyemo" }),
     ).toBeInTheDocument();
     expect(
       screen.getByText("Graphic Designer and Social Media Manager"),
