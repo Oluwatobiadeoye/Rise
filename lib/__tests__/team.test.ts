@@ -47,7 +47,7 @@ describe("team roster", () => {
         "EACOED Model High School, Isokun Area, Oyo town, Oyo State, class of 2013.",
         "SPED International Secondary School, Akinmorin, Oyo State, class of 2013.",
         "Nesto College, Erelu, Oyo town, Oyo State, class of 2013.",
-        "Ijaye Ojokoro Senior High School, Lagos State.",
+        "Ijaye Ojokoro Senior High School, Lagos State, class of 2009.",
       ]),
     );
   });
