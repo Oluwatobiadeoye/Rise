@@ -13,6 +13,7 @@ import quadriPhoto from "@/public/team/quadri.png";
 import ayoPhoto from "@/public/team/ayo.png";
 import kunlePhoto from "@/public/team/kunle.png";
 import yusufPhoto from "@/public/team/yusuf.jpeg";
+import mojetoluwaPhoto from "@/public/team/mojetoluwa.jpeg";
 
 export type TeamMember = {
   slug: string;
@@ -44,6 +45,7 @@ const schoolAffiliations = {
   eacoed: "EACOED Model High School, Isokun Area, Oyo town, Oyo State, class of 2013.",
   sped: "SPED International Secondary School, Akinmorin, Oyo State, class of 2013.",
   nesto: "Nesto College, Erelu, Oyo town, Oyo State, class of 2013.",
+  olivet: "Olivet Baptist High School, Oyo, Oyo State.",
   ijaye: "Ijaye Ojokoro Senior High School, Lagos State, class of 2009.",
 } as const;
 
@@ -148,6 +150,23 @@ export const team: ReadonlyArray<TeamMember> = [
     school: schoolAffiliations.ijaye,
     linkedin: "https://www.linkedin.com/in/badmus-yusuf-36915671",
     behance: "https://www.behance.net/yusufbadmus",
+  },
+];
+
+export type Member = {
+  slug: string;
+  name: string;
+  school?: string;
+  photo?: StaticImageData;
+};
+
+/** General RISE members, shown below the Founding Executives. */
+export const members: ReadonlyArray<Member> = [
+  {
+    slug: "benaiah-mojetoluwa",
+    name: "Benaiah Adeyemo Mojetoluwa",
+    school: schoolAffiliations.olivet,
+    photo: mojetoluwaPhoto,
   },
 ];
 

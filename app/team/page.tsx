@@ -1,5 +1,6 @@
 import { pageMetadata } from "@/lib/metadata";
 import { PageHeader } from "@/components/shared/PageHeader";
+import { MembersSection } from "@/components/team/MembersSection";
 import { TeamGrid } from "@/components/team/TeamGrid";
 
 export const metadata = pageMetadata({
@@ -18,6 +19,7 @@ export default function TeamPage() {
         lede="RISE Initiative is led by its Founding Executives: the professionals, mentors, and community leaders setting the organisation's direction and driving its mission forward."
       />
       <TeamGrid />
+      <MembersSection />
     </>
   );
 }

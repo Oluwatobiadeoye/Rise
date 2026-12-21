@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { team, hasBio } from "../team";
+import { team, members, hasBio } from "../team";
 
 describe("team roster", () => {
   it("lists the full roster in draft order", () => {
@@ -50,5 +50,10 @@ describe("team roster", () => {
         "Ijaye Ojokoro Senior High School, Lagos State, class of 2009.",
       ]),
     );
+  });
+
+  it("lists general members separately from the founding executives", () => {
+    expect(members.map((m) => m.slug)).toEqual(["benaiah-mojetoluwa"]);
+    expect(team.some((m) => m.slug === "benaiah-mojetoluwa")).toBe(false);
   });
 });
