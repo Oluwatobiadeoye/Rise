@@ -32,6 +32,11 @@ describe("team roster", () => {
     ).toEqual(["fareedah-adedeji", "oluwadara-adedeji"]);
   });
 
+  it("gives every member a school affiliation except Yusuf", () => {
+    const withoutSchool = team.filter((m) => !m.school).map((m) => m.slug);
+    expect(withoutSchool).toEqual(["yusuf-badmus"]);
+  });
+
   it("uses specific school localities", () => {
     expect(new Set(team.map((member) => member.school).filter(Boolean))).toEqual(
       new Set([

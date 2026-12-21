@@ -83,7 +83,7 @@ export const team: ReadonlyArray<TeamMember> = [
     location: "Iowa, United States of America",
     photo: kunlePhoto,
     bio: [
-      "Kunle is a data scientist and researcher with over six years of experience spanning academic research, engineering, technology transfer, and asset infrastructure management. He is currently a PhD candidate at Iowa State University, working within the Program for Sustainable Pavement Engineering Research. His work focuses on applying data-driven approaches to infrastructure systems, with particular interest in pavement performance, infrastructure sustainability, and long-term asset optimization.",
+      "Kunle is a data scientist and researcher with over six years of experience spanning academic research, engineering, technology transfer, and asset infrastructure management. He is currently a PhD candidate at Iowa State University, working within the Program for Sustainable Pavement Engineering Research. His work focuses on applying data-driven approaches to infrastructure systems, with particular interest in pavement performance, infrastructure sustainability, and long-term asset optimisation.",
       "Kunle is passionate about data science, politics, and community development.",
     ],
     school: schoolAffiliations.eacoed,
@@ -98,7 +98,7 @@ export const team: ReadonlyArray<TeamMember> = [
     photo: ayoPhoto,
     bio: [
       "Ayo is a doctoral researcher in animal breeding and genetics with over three years of experience in research, data analysis, and scientific problem-solving. She currently works as a Research Scientist at the Natural Resources Institute Finland (Luke) while pursuing her PhD in Animal Breeding and Genomics at the University of Helsinki, Finland.",
-      "Through her academic and mentoring experiences as a student tutor at the University of Helsinki, she has developed a strong passion for youth development and is committed to helping young people maximize their potential and make meaningful contributions to their communities.",
+      "Through her academic and mentoring experiences as a student tutor at the University of Helsinki, she has developed a strong passion for youth development and is committed to helping young people maximise their potential and make meaningful contributions to their communities.",
     ],
     school: schoolAffiliations.sped,
     linkedin: "https://www.linkedin.com/in/ayo-salaudeen-4626511a4/",
@@ -125,7 +125,7 @@ export const team: ReadonlyArray<TeamMember> = [
     location: "Lagos, Nigeria",
     photo: quadriPhoto,
     bio: [
-      "Abdul-Quadri is a Surveyor and Geospatial Professional with over six years of experience in field operations, mapping, and community-focused projects. He has contributed to major projects, including the construction of Marina Interchange Hub developed in partnership with the Agence Française de Développement (AFD), and has actively supported youth development through the Young Surveyors Network (YSN) Lagos state by organizing training, mentorship, and capacity-building programs.",
+      "Abdul-Quadri is a Surveyor and Geospatial Professional with over six years of experience in field operations, mapping, and community-focused projects. He has contributed to major projects, including the construction of Marina Interchange Hub developed in partnership with the Agence Française de Développement (AFD), and has actively supported youth development through the Young Surveyors Network (YSN) Lagos state by organising training, mentorship, and capacity-building programmes.",
       "Having held several leadership positions, including Chairman of the O3 Spell Quest Competition and Convention Chairman at the Junior Chamber International Federal School of Surveying, Oyo, he has developed strong skills in team coordination, stakeholder engagement, and project execution. He believes in using knowledge, leadership, and service to inspire others to pursue excellence, embrace continuous learning, and contribute meaningfully to society. Through his work and volunteer engagements, he hopes to empower young people with the skills, confidence, and opportunities needed to create positive change in their communities and beyond.",
     ],
     school: schoolAffiliations.sped,
@@ -138,7 +138,7 @@ export const team: ReadonlyArray<TeamMember> = [
     profession: "Visual Designer",
     photo: yusufPhoto,
     bio: [
-      "Yusuf is a Visual Designer and Digital Marketing Specialist with over seven years of experience helping businesses build their brands and grow their digital presence. He is the Team Lead at Smartech Mediaplus, where he leads creative and digital marketing initiatives. He specializes in brand identity, User Interface and User Experience (UI/UX) and mobile app design, website development, digital advertising and lead generation.",
+      "Yusuf is a Visual Designer and Digital Marketing Specialist with over seven years of experience helping businesses build their brands and grow their digital presence. He is the Team Lead at Smartech Mediaplus, where he leads creative and digital marketing initiatives. He specialises in brand identity, User Interface and User Experience (UI/UX) and mobile app design, website development, digital advertising and lead generation.",
       "Beyond his professional work, Yusuf is passionate about youth development and digital inclusion. During his undergraduate years at the University of Ibadan, he served as Financial Secretary of the National Association of Oyo State Students and Sports Director of the Department of Geography. He has also contributed to youth career awareness by facilitating an orientation session at Police Public School, Abuja, introducing students to career opportunities in digital technology. He believes in the power of design and technology to create opportunities, solve problems and inspire the next generation to participate in the digital economy.",
     ],
     linkedin: "https://www.linkedin.com/in/badmus-yusuf-36915671",
