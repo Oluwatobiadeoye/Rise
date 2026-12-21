@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ImagePlaceholder } from "@/components/shared/ImagePlaceholder";
-import { LinkedinIcon } from "@/components/shared/icons";
+import { BehanceIcon, LinkedinIcon } from "@/components/shared/icons";
 import { hasBio, type TeamMember } from "@/lib/team";
 
 type TeamMemberCardProps = {
@@ -55,6 +55,17 @@ export function TeamMemberCard({ member, divider = true }: TeamMemberCardProps) 
               className="text-[#0A66C2] transition-opacity hover:opacity-80"
             >
               <LinkedinIcon className="size-5" />
+            </Link>
+          )}
+          {member.behance && (
+            <Link
+              href={member.behance}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${member.name} on Behance`}
+              className="text-[#0057FF] transition-opacity hover:opacity-80"
+            >
+              <BehanceIcon className="size-5" />
             </Link>
           )}
         </div>

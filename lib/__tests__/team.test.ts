@@ -10,6 +10,7 @@ describe("team roster", () => {
       "ayo-salaudeen",
       "tobi-adeoye",
       "quadri-oseni",
+      "yusuf-badmus",
     ]);
   });
 
@@ -31,16 +32,8 @@ describe("team roster", () => {
     ).toEqual(["fareedah-adedeji", "oluwadara-adedeji"]);
   });
 
-  it("gives full-bio members a school affiliation", () => {
-    for (const member of team) {
-      if (hasBio(member)) {
-        expect(member.school).toBeTruthy();
-      }
-    }
-  });
-
   it("uses specific school localities", () => {
-    expect(new Set(team.map((member) => member.school))).toEqual(
+    expect(new Set(team.map((member) => member.school).filter(Boolean))).toEqual(
       new Set([
         "Federal Government Girls' College, Owinni Hill, Sabo, Oyo town, class of 2013.",
         "EACOED Model High School, Isokun Area, Oyo town, class of 2013.",

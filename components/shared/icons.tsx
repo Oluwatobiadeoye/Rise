@@ -48,6 +48,18 @@ export function LinkedinIcon(props: SVGProps<SVGSVGElement>) {
   );
 }
 
+export function BehanceIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...base(props)}>
+      <path d="M2 6h6a3 3 0 0 1 0 6H2z" />
+      <path d="M2 12h7a3 3 0 0 1 0 6H2z" />
+      <path d="M15 7h6" />
+      <path d="M21 14a3.5 3.5 0 1 0-1 2.5" />
+      <path d="M14.5 14h6.5" />
+    </svg>
+  );
+}
+
 export const socialIcons: Record<
   SocialKey,
   (props: SVGProps<SVGSVGElement>) => React.ReactElement

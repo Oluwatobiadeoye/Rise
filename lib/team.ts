@@ -12,6 +12,7 @@ import tobiPhoto from "@/public/team/tobi.png";
 import quadriPhoto from "@/public/team/quadri.png";
 import ayoPhoto from "@/public/team/ayo.png";
 import kunlePhoto from "@/public/team/kunle.png";
+import yusufPhoto from "@/public/team/yusuf.jpeg";
 
 export type TeamMember = {
   slug: string;
@@ -29,6 +30,8 @@ export type TeamMember = {
   photo?: StaticImageData;
   /** LinkedIn profile URL. */
   linkedin?: string;
+  /** Behance portfolio URL. */
+  behance?: string;
   /** Marks a founder; renders a chip above the name on the card. */
   isCoFounder?: boolean;
 };
@@ -127,6 +130,19 @@ export const team: ReadonlyArray<TeamMember> = [
     ],
     school: schoolAffiliations.sped,
     linkedin: "https://www.linkedin.com/in/abdul-quadri-oseni-a72b74197/",
+  },
+  {
+    slug: "yusuf-badmus",
+    name: "Yusuf Adewale Badmus",
+    role: "Head, Brand and Creative Design",
+    profession: "Visual Designer",
+    photo: yusufPhoto,
+    bio: [
+      "Yusuf is a Visual Designer and Digital Marketing Specialist with over seven years of experience helping businesses build their brands and grow their digital presence. He is the Team Lead at Smartech Mediaplus, where he leads creative and digital marketing initiatives. He specializes in brand identity, User Interface and User Experience (UI/UX) and mobile app design, website development, digital advertising and lead generation.",
+      "Beyond his professional work, Yusuf is passionate about youth development and digital inclusion. During his undergraduate years at the University of Ibadan, he served as Financial Secretary of the National Association of Oyo State Students and Sports Director of the Department of Geography. He has also contributed to youth career awareness by facilitating an orientation session at Police Public School, Abuja, introducing students to career opportunities in digital technology. He believes in the power of design and technology to create opportunities, solve problems and inspire the next generation to participate in the digital economy.",
+    ],
+    linkedin: "https://www.linkedin.com/in/badmus-yusuf-36915671",
+    behance: "https://www.behance.net/yusufbadmus",
   },
 ];
 

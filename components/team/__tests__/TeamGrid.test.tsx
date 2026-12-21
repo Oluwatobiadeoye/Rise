@@ -5,7 +5,7 @@ import { TeamGrid } from "../TeamGrid";
 describe("TeamGrid", () => {
   it("renders a card for every member", () => {
     render(<TeamGrid />);
-    expect(screen.getAllByRole("heading", { level: 3 })).toHaveLength(6);
+    expect(screen.getAllByRole("heading", { level: 3 })).toHaveLength(7);
   });
 
   it("renders a bio for every member, with no coming-soon cards", () => {
