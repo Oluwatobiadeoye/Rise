@@ -8,6 +8,7 @@ describe("Vision", () => {
     expect(
       screen.getByRole("heading", { name: /Vision and mission/i }),
     ).toBeInTheDocument();
+    expect(screen.getByText(/^We envision thriving communities/)).toBeInTheDocument();
     expect(
       screen.getByText(/success becomes a catalyst for collective progress/i),
     ).toBeInTheDocument();

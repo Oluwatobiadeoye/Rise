@@ -4,7 +4,7 @@ import { Eyebrow } from "@/components/shared/Eyebrow";
 const statements: ReadonlyArray<{ label: string; text: string }> = [
   {
     label: "Our vision",
-    text: "To build thriving communities where potential is connected to opportunity, leaders of character and competence emerge, and success becomes a catalyst for collective progress.",
+    text: "We envision thriving communities where potential is connected to opportunity, where leaders of character and competence emerge, and where success becomes a catalyst for collective progress.",
   },
   {
     label: "Our mission",
